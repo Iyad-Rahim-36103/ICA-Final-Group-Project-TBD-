@@ -22,3 +22,16 @@ Team: TBD Muhammad Wasay 36098, Iyad Rahim 36103, Aiza Adil Kushtiwala 37270, Ka
 - `06_weekly_progress_log_week1.md` — Week 1 meeting log (2026-11-06): Charter, scope, and PBS/SBP variable selection
 - `06_weekly_progress_log_week2.md` — Week 2 meeting log (2026-11-13): Dataset compilation, dictionary, and quality checks
 - `06_weekly_progress_log_week3.md` — Week 3 meeting log (2026-11-20): Descriptive summaries, regime comparisons, and core
+`06_weekly_progress_log_week3.md` — Week 3 meeting log (2026-11-20): Descriptive summaries, regime comparisons, and core charts
+- `06_weekly_progress_log_week4.md` — Week 4 meeting log (2026-11-27): OLS regression diagnostics, final report, and presentation readiness
+- `07_final_report.md` — Complete empirical findings, statistical tables, policy interpretation, and study limitations
+- `08_presentation_plan.md` — Structured slide-by-slide presentation guide and anticipated Q&A
+- `pakistan_trade_deficit_pbs_sbp_2015_2025.csv` — Harmonized monthly dataset (132 rows × 17 columns)
+- `pakistan_trade_deficit_analysis.ipynb` — Reproducible Jupyter Notebook containing all Python code, summary tables, regression output, and embedded charts
+- `fig1_monthly_trade_trend.png` — Monthly merchandise exports, imports, and trade deficit time series (2015–2025)
+- `fig2_regime_comparison.png` — Mean monthly trade metrics across four macroeconomic policy regimes
+- `fig3_import_export_drivers.png` — Annual structural composition of imports vs. textile-concentrated exports
+- `fig4_fx_deficit_drivers_scatter.png` — Bivariate scatter plots of energy/capital imports and PKR/USD depreciation against trade deficit dynamics
+
+## Reproducibility Note
+All numbers, tables, and visual findings in `07_final_report.md` and `08_presentation_plan.md` are generated directly from `pakistan_trade_deficit_pbs_sbp_2015_2025.csv` via `pakistan_trade_deficit_analysis.ipynb`.
