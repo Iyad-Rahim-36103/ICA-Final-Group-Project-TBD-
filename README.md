@@ -1,9 +1,9 @@
-# ICA-Final-Group-Project-TBD-
-Team: TBD Muhammad Wasay 36098, Iyad Rahim 36103, Aiza Adil Kushtiwala 37270, Kazi Abdul Majeed 37175
+# ICA-Final-Group-Project-101446-7 
+Team: 101446-7 Muhammad Wasay 36098, Iyad Rahim 36103, Aiza Adil Kushtiwala 37270, Kazi Abdul Majeed 37175
 # Student Data Analytics Project Kit: Pakistan's Persistent Trade Deficit
 **Project Title:** Pakistan's Persistent Trade Deficit  
 **Research Question:** What are the structural drivers behind Pakistan's persistent trade deficit over the last decade (2015–2025)?  
-**Team ID:** TBD  
+**Team ID:** 101446-7
 **Team Members:**
 - Muhammad Wasay (36098) — Coordinator
 - Iyad Rahim (36103) — Data Lead
